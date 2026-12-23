@@ -11,18 +11,19 @@ export const pt: Translations = {
 		background: "Experiência",
 		skills: "Habilidades",
 		projects: "Projetos",
+		contact: "Contato",
 	},
 	hero: {
 		greeting: "Olá, eu sou",
 		name: "Geldo Pina Costa",
-		role: "Engenheiro Full-Stack Sênior · Engenheiro de IA",
+		role: "Engenheiro de Software Sênior · PDV e Checkout",
 		tagline:
 			"15 anos transformando problemas complexos em produtos simples e confiáveis. Construo plataformas web ponta a ponta — de frontends React refinados a backends escaláveis — e aplico IA para entregar soluções mais inteligentes e rápidas. Filosofia: faça simples e certo.",
 	},
 	about: {
 		title: "Sobre",
-		lead: "Hoje lidero a engenharia de um checkout omnichannel que move 500+ lojas de varejo no Brasil — um sistema onde confiabilidade e performance não são negociáveis.",
-		bio: "Em Varejo, Finanças, Governo e Agronegócio, arquitetei soluções full-stack, construí bibliotecas de componentes, mentorei engenheiros e trabalhei junto ao design para entregar experiências que as pessoas gostam de usar. Recentemente venho unindo essa base à engenharia de IA — integrando LLMs e ferramentas inteligentes em produtos reais. Avanço rápido sem quebrar a confiança, e me importo tanto com arquitetura limpa quanto com as pessoas que a constroem.",
+		lead: "Construo o checkout omnichannel de um grupo de varejo com 440 lojas no Brasil: PDV mobile, self-checkout e desktop. Na loja, checkout lento ou quebrado vira fila, então confiabilidade e velocidade vêm primeiro.",
+		bio: "Antes do varejo, fiz software para banco, governo e agronegócio, incluindo uma plataforma antifraude de cartões. Gosto de bibliotecas de componentes, arquitetura limpa e trabalho lado a lado com designers. Hoje também construo com agentes de IA, e é nos meus projetos que testo o que eles fazem de verdade.",
 	},
 	skills: {
 		title: "Habilidades",
@@ -41,6 +42,7 @@ export const pt: Translations = {
 		liveCta: "Ver demo",
 		sourceCta: "Código",
 		descriptions: {
+			hub: "Um painel que acompanha todos os meus projetos. Lê o status no Notion e os commits na API do GitHub, e agrupa os commits em uma linha do tempo fácil de ler.",
 			"xml-formatter":
 				"Um formatador de XML em tela cheia — identa, minifica e inspeciona XML com realce de sintaxe ao vivo, arrastar-e-soltar e URLs compartilháveis comprimidas. Tudo no cliente, sem backend.",
 			"json-formatter":

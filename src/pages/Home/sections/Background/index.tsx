@@ -21,7 +21,7 @@ const background: Record<string, Background[]> = {
 			company: "Riachuelo",
 			period: "Nov 2019 - Present",
 			description:
-				"Participating in the Pdv Omni (Omnichannel Point of Sale) project, a new point of sale system for Riachuelo stores, which will enable the same sales background across various platforms, whether traditional store checkout, mobile POS, self-checkout or e-commerce. Activities: Analysis and Development (back-end and front-end). More focused on the front-end, creating the component library, screens and working together with UI/UXs on usability issues.",
+				"I build Riachuelo's in-house omnichannel point of sale, which gives stores the same sales experience on the traditional till, mobile POS and self-checkout. I work across the back end and front end, with most of my time on the front end: I created the component library and the screens, and I work with UI/UX on usability.",
 			skills: [
 				"React",
 				"React Native",
@@ -70,7 +70,7 @@ const background: Record<string, Background[]> = {
 			company: "Riachuelo",
 			period: "Nov 2019 - Atual",
 			description:
-				"Participante do projeto Pdv Omni (Ponto de venda omnichannel), novo sistema dos pontos de venda das lojas Riachuelo, que possibilitará a mesma experiência de venda para diversas plataformas, seja o caixa tradicional de loja, pdv mobile, self checkout ou ecommerce. Atividades: Análise e Desenvolvimento (back-end e front-end). Mais focado na parte do front, com a criação da biblioteca de componentes, telas e atuando junto com os UI/UXs com questões relacionadas à usabilidade.",
+				"Construo o PDV omnichannel próprio da Riachuelo, que dá às lojas a mesma experiência de venda no caixa tradicional, no PDV mobile e no self-checkout. Atuo no back-end e no front-end, com mais tempo no front: criei a biblioteca de componentes e as telas, e trabalho com UI/UX na usabilidade.",
 			skills: [
 				"React",
 				"React Native",
@@ -119,7 +119,7 @@ const background: Record<string, Background[]> = {
 			company: "Riachuelo",
 			period: "Nov 2019 - Présent",
 			description:
-				"Participation au projet Pdv Omni (Point de vente omnicanal), un nouveau système de point de vente pour les magasins Riachuelo, qui permettra la même expérience de vente sur diverses plateformes : caisse traditionnelle, PDV mobile, self-checkout ou e-commerce. Activités : Analyse et Développement (back-end et front-end). Davantage axé sur le front-end, avec la création de la bibliothèque de composants, des écrans et le travail avec les UI/UX sur les questions d'ergonomie.",
+				"Je construis le point de vente omnicanal interne de Riachuelo, qui offre la même expérience de vente en caisse traditionnelle, sur PDV mobile et en self-checkout. Je travaille sur le back-end et le front-end, surtout le front-end : j'ai créé la bibliothèque de composants et les écrans, et je travaille avec l'UI/UX sur l'ergonomie.",
 			skills: [
 				"React",
 				"React Native",

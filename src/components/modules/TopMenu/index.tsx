@@ -57,6 +57,7 @@ export function TopMenu({ activeSection }: TopMenuProps) {
 			{ id: "background", label: strings.nav.background, href: "#background" },
 			{ id: "skills", label: strings.nav.skills, href: "#skills" },
 			{ id: "projects", label: strings.nav.projects, href: "#projects" },
+			{ id: "contact", label: strings.nav.contact, href: "#contact" },
 		],
 		[strings],
 	);
@@ -69,7 +70,7 @@ export function TopMenu({ activeSection }: TopMenuProps) {
 		<header id="top-menu" className={headerClassName}>
 			<Surface isScrolled={isScrolled} scrolledStyle={TOP_MENU_SCROLLED_STYLE}>
 				<Layout
-					brand={<Brand href="/" />}
+					brand={<Brand href={import.meta.env.BASE_URL} />}
 					links={<Links items={items} activeSection={activeSection} />}
 					controls={
 						<Controls

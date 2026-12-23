@@ -41,7 +41,7 @@ const timelineData = {
 			endYear: "Present",
 			role: "Senior Software Engineer",
 			description:
-				"Leading development of omnichannel POS system impacting 500+ retail stores across Brazil. (Also briefly worked at Resource IT in 2019).",
+				"Leading development of omnichannel POS system for a retail group with 440 stores across Brazil. (Also briefly worked at Resource IT in 2019).",
 		},
 	],
 	pt: [
@@ -79,7 +79,7 @@ const timelineData = {
 			endYear: "Atual",
 			role: "Engenheiro de Software Sênior",
 			description:
-				"Liderando desenvolvimento de sistema de checkout omnichannel impactando 500+ lojas no Brasil. (Neste mesmo ano atuei brevemente na Resource IT).",
+				"Liderando desenvolvimento de sistema de checkout omnichannel de um grupo de varejo com 440 lojas no Brasil. (Neste mesmo ano atuei brevemente na Resource IT).",
 		},
 	],
 	fr: [
@@ -117,7 +117,7 @@ const timelineData = {
 			endYear: "Présent",
 			role: "Ingénieur Logiciel Senior",
 			description:
-				"Direction du développement frontend pour un système de PDV omnicanal dans plus de 500 magasins.",
+				"Direction du développement frontend pour un système de PDV omnicanal d'un groupe de 440 magasins.",
 		},
 	],
 };
@@ -156,9 +156,7 @@ export function Timeline({
 			{data.map((item, index) => {
 				const startY = Number.parseInt(item.startYear, 10);
 				const endY =
-					item.endYear === "Present" || item.endYear === "Atual"
-						? new Date().getFullYear()
-						: Number.parseInt(item.endYear, 10);
+					Number.parseInt(item.endYear, 10) || new Date().getFullYear();
 
 				const duration = Math.max(endY - startY, 0.5);
 				const isLast = index === data.length - 1;

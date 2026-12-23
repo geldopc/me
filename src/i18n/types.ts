@@ -25,6 +25,7 @@ export interface Translations {
 		background: string;
 		skills: string;
 		projects: string;
+		contact: string;
 	};
 	hero: {
 		greeting: string;
