@@ -40,10 +40,45 @@ export const RESUME_FILES: ResumeFile[] = [
 
 export const PROJECTS: Project[] = [
 	{
+		id: "home",
+		name: "myHome",
+		repo: "https://github.com/geldopc/myHome",
+		status: "in-progress",
+		tech: [
+			"React Native",
+			"TypeScript",
+			"Fastify",
+			"tRPC",
+			"NATS",
+			"PostgreSQL",
+			"Docker",
+		],
+	},
+	{
+		id: "pronunciation",
+		name: "myPronunciationClass",
+		url: "https://geldopc.github.io/myPronunciationClass/",
+		tech: [
+			"React",
+			"TypeScript",
+			"TanStack Start",
+			"Firebase",
+			"Web Speech API",
+		],
+	},
+	{
+		id: "lucky",
+		name: "myLucky",
+		url: "https://mylucky-lotofacil.vercel.app",
+		repo: "https://github.com/geldopc/myLucky",
+		tech: ["React", "TypeScript", "Vite", "Vitest", "GitHub Actions"],
+	},
+	{
 		id: "hub",
 		name: "myHub",
 		url: "https://geldopc.github.io/myHub/",
 		repo: "https://github.com/geldopc/myHub",
+		status: "in-progress",
 		tech: [
 			"React",
 			"TypeScript",

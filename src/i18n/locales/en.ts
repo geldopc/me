@@ -41,7 +41,13 @@ export const en: Translations = {
 		empty: "Featured projects coming soon",
 		liveCta: "Live demo",
 		sourceCta: "Source",
+		inProgress: "In progress",
 		descriptions: {
+			home: "A household task app with points and rewards. Mobile app in React Native, backend split into services that talk through events, each with its own database.",
+			pronunciation:
+				"Listening and speaking practice from video lessons. Repeat each line out loud and get a pronunciation score. Teachers create the lessons, students track progress.",
+			lucky:
+				"Builds sets of 11 lottery games with mathematically guaranteed minimum results, then checks them against every past draw. A daily job keeps the draw history up to date.",
 			hub: "A dashboard that tracks all my projects. It reads status from Notion and commits from the GitHub API, then groups the commits into a readable timeline.",
 			"xml-formatter":
 				"A full-screen XML formatter — prettify, minify and inspect XML with live syntax highlighting, drag-and-drop and shareable compressed URLs. Fully client-side, no backend.",
