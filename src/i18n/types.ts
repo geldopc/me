@@ -14,8 +14,9 @@ export interface ResumeFile {
 export interface Project {
 	id: string;
 	name: string;
-	url: string;
+	url?: string;
 	repo?: string;
+	status?: "in-progress";
 	tech: string[];
 }
 
@@ -25,6 +26,7 @@ export interface Translations {
 		background: string;
 		skills: string;
 		projects: string;
+		contact: string;
 	};
 	hero: {
 		greeting: string;
@@ -53,6 +55,7 @@ export interface Translations {
 		empty: string;
 		liveCta: string;
 		sourceCta: string;
+		inProgress: string;
 		descriptions: Record<string, string>;
 	};
 	resume: {
