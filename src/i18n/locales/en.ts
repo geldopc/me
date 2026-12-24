@@ -48,7 +48,7 @@ export const en: Translations = {
 				"Listening and speaking practice from video lessons. Repeat each line out loud and get a pronunciation score. Teachers create the lessons, students track progress.",
 			lucky:
 				"Builds sets of 11 lottery games with mathematically guaranteed minimum results, then checks them against every past draw. A daily job keeps the draw history up to date.",
-			hub: "A dashboard that tracks all my projects. It reads status from Notion and commits from the GitHub API, then groups the commits into a readable timeline.",
+			hub: "A dashboard that tracks all my projects. It reads tasks and commits from the GitHub API, then groups the commits into a readable timeline.",
 			"xml-formatter":
 				"A full-screen XML formatter — prettify, minify and inspect XML with live syntax highlighting, drag-and-drop and shareable compressed URLs. Fully client-side, no backend.",
 			"json-formatter":

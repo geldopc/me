@@ -48,7 +48,7 @@ export const pt: Translations = {
 				"Treino de listening e speaking a partir de videoaulas. Repita cada frase em voz alta e receba uma nota de pronúncia. Professores criam as aulas, alunos acompanham o progresso.",
 			lucky:
 				"Monta conjuntos de 11 jogos da Lotofácil com resultado mínimo garantido pela matemática e confere com todos os concursos já realizados. Uma rotina diária mantém o histórico atualizado.",
-			hub: "Um painel que acompanha todos os meus projetos. Lê o status no Notion e os commits na API do GitHub, e agrupa os commits em uma linha do tempo fácil de ler.",
+			hub: "Um painel que acompanha todos os meus projetos. Lê as tarefas e os commits na API do GitHub e agrupa os commits em uma linha do tempo fácil de ler.",
 			"xml-formatter":
 				"Um formatador de XML em tela cheia — identa, minifica e inspeciona XML com realce de sintaxe ao vivo, arrastar-e-soltar e URLs compartilháveis comprimidas. Tudo no cliente, sem backend.",
 			"json-formatter":
