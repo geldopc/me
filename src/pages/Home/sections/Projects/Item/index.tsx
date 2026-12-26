@@ -15,9 +15,16 @@ export interface ItemProps {
 	description: string;
 	liveCta: string;
 	sourceCta: string;
+	inProgress: string;
 }
 
-export function Item({ project, description, liveCta, sourceCta }: ItemProps) {
+export function Item({
+	project,
+	description,
+	liveCta,
+	sourceCta,
+	inProgress,
+}: ItemProps) {
 	return (
 		<Card
 			id={`project-${project.id}`}
@@ -25,7 +32,14 @@ export function Item({ project, description, liveCta, sourceCta }: ItemProps) {
 		>
 			<CardHeader className="border-none pb-0">
 				<CardTitle className="font-space-grotesk text-2xl">
-					{project.name}
+					<span className="flex flex-wrap items-center gap-3">
+						{project.name}
+						{project.status === "in-progress" && (
+							<Badge id={`project-${project.id}-status`} variant="secondary">
+								{inProgress}
+							</Badge>
+						)}
+					</span>
 				</CardTitle>
 				<CardDescription className="text-black/70 dark:text-white/70 text-base leading-relaxed">
 					{description}
@@ -44,12 +58,14 @@ export function Item({ project, description, liveCta, sourceCta }: ItemProps) {
 					))}
 				</div>
 				<div className="flex flex-wrap gap-3">
-					<Button asChild size="lg">
-						<a href={project.url} target="_blank" rel="noopener noreferrer">
-							<ArrowUpRightIcon />
-							{liveCta}
-						</a>
-					</Button>
+					{project.url && (
+						<Button asChild size="lg">
+							<a href={project.url} target="_blank" rel="noopener noreferrer">
+								<ArrowUpRightIcon />
+								{liveCta}
+							</a>
+						</Button>
+					)}
 					{project.repo && (
 						<Button asChild variant="outline" size="lg">
 							<a href={project.repo} target="_blank" rel="noopener noreferrer">

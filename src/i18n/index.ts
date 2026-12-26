@@ -7,5 +7,10 @@ import type { Translations } from "@/i18n/types";
 export const translations: Record<Language, Translations> = { pt, en, fr };
 
 export type { Language } from "@/i18n/config";
-export { DEFAULT_LANGUAGE, LANGUAGES, RESUME_FILES } from "@/i18n/config";
+export {
+	DEFAULT_LANGUAGE,
+	detectLanguage,
+	LANGUAGES,
+	RESUME_FILES,
+} from "@/i18n/config";
 export type { Project, ResumeFile, SkillTag, Translations } from "@/i18n/types";

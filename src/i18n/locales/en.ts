@@ -11,18 +11,19 @@ export const en: Translations = {
 		background: "Background",
 		skills: "Skills",
 		projects: "Projects",
+		contact: "Contact",
 	},
 	hero: {
 		greeting: "Hi, I'm",
 		name: "Geldo Pina Costa",
-		role: "Senior Full-Stack Engineer · AI Engineer",
+		role: "Senior Software Engineer · Point of Sale & Checkout",
 		tagline:
 			"15 years turning complex problems into simple, reliable products. I build end-to-end web platforms — from polished React frontends to scalable backends — and apply AI to ship smarter, faster solutions. Philosophy: make it simple and right.",
 	},
 	about: {
 		title: "About",
-		lead: "I currently lead the engineering of an omnichannel checkout that powers 500+ retail stores across Brazil — a system where reliability and performance are non-negotiable.",
-		bio: "Across Retail, Finance, Government and Agribusiness, I've architected full-stack solutions, built component libraries, mentored engineers and partnered with design to ship experiences people enjoy using. Lately I've been pairing that foundation with AI engineering — integrating LLMs and intelligent tooling into real products. I move fast without breaking trust, and I care as much about clean architecture as about the people building it.",
+		lead: "I build the omnichannel checkout of a retail group with 440 stores across Brazil: mobile POS, self-checkout and desktop. In a store, slow or broken checkout means a queue, so reliability and speed come first.",
+		bio: "Before retail, I built software for banking, government and agribusiness, including a bank-card antifraud platform. I like component libraries, clean architecture and working side by side with designers. These days I also build with AI agents, and my own projects are where I test what they can really do.",
 	},
 	skills: {
 		title: "Skills",
@@ -40,7 +41,14 @@ export const en: Translations = {
 		empty: "Featured projects coming soon",
 		liveCta: "Live demo",
 		sourceCta: "Source",
+		inProgress: "In progress",
 		descriptions: {
+			home: "A household task app with points and rewards. Mobile app in React Native, backend split into services that talk through events, each with its own database.",
+			pronunciation:
+				"Listening and speaking practice from video lessons. Repeat each line out loud and get a pronunciation score. Teachers create the lessons, students track progress.",
+			lucky:
+				"Builds sets of 11 lottery games with mathematically guaranteed minimum results, then checks them against every past draw. A daily job keeps the draw history up to date.",
+			hub: "A dashboard that tracks all my projects. It reads tasks and commits from the GitHub API, then groups the commits into a readable timeline.",
 			"xml-formatter":
 				"A full-screen XML formatter — prettify, minify and inspect XML with live syntax highlighting, drag-and-drop and shareable compressed URLs. Fully client-side, no backend.",
 			"json-formatter":

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
-import { createContext, useCallback, useState } from "react";
+import { createContext, useCallback, useEffect, useState } from "react";
 import {
-	DEFAULT_LANGUAGE,
+	detectLanguage,
 	LANGUAGES,
 	type Language,
 	type Translations,
@@ -33,7 +33,11 @@ interface LanguageProviderProps {
 }
 
 export function LanguageProvider({ children }: LanguageProviderProps) {
-	const [language, setLanguage] = useState<Language>(DEFAULT_LANGUAGE);
+	const [language, setLanguage] = useState<Language>(detectLanguage);
+
+	useEffect(() => {
+		document.documentElement.lang = language;
+	}, [language]);
 
 	const cycleLanguage = useCallback(() => {
 		setLanguage((current) => {

@@ -11,18 +11,19 @@ export const fr: Translations = {
 		background: "Parcours",
 		skills: "Compétences",
 		projects: "Projets",
+		contact: "Contact",
 	},
 	hero: {
 		greeting: "Bonjour, je suis",
 		name: "Geldo Pina Costa",
-		role: "Ingénieur Full-Stack Senior · Ingénieur IA",
+		role: "Ingénieur Logiciel Senior · Point de vente et Checkout",
 		tagline:
 			"15 ans à transformer des problèmes complexes en produits simples et fiables. Je conçois des plateformes web de bout en bout — des frontends React soignés aux backends évolutifs — et j'applique l'IA pour livrer des solutions plus intelligentes et plus rapides. Philosophie : faire simple et juste.",
 	},
 	about: {
 		title: "À propos",
-		lead: "Je dirige aujourd'hui l'ingénierie d'un checkout omnicanal qui alimente plus de 500 magasins de détail au Brésil — un système où la fiabilité et la performance ne sont pas négociables.",
-		bio: "Dans le commerce de détail, la finance, le secteur public et l'agro-industrie, j'ai conçu des solutions full-stack, créé des bibliothèques de composants, encadré des ingénieurs et collaboré avec le design pour livrer des expériences que les gens aiment utiliser. Récemment, j'ai associé ces bases à l'ingénierie de l'IA — en intégrant des LLM et des outils intelligents dans de vrais produits. J'avance vite sans rompre la confiance, et je tiens autant à une architecture propre qu'aux personnes qui la construisent.",
+		lead: "Je construis le checkout omnicanal d'un groupe de 440 magasins au Brésil : PDV mobile, self-checkout et desktop. En magasin, un checkout lent ou en panne crée une file d'attente : la fiabilité et la vitesse passent d'abord.",
+		bio: "Avant le commerce de détail, j'ai développé des logiciels pour la banque, le secteur public et l'agro-industrie, dont une plateforme antifraude pour cartes bancaires. J'aime les bibliothèques de composants, l'architecture propre et le travail côte à côte avec les designers. Aujourd'hui, je construis aussi avec des agents IA, et mes projets me servent à tester ce qu'ils savent vraiment faire.",
 	},
 	skills: {
 		title: "Compétences",
@@ -41,7 +42,14 @@ export const fr: Translations = {
 		empty: "Projets en vedette bientôt disponibles",
 		liveCta: "Démo",
 		sourceCta: "Code",
+		inProgress: "En cours",
 		descriptions: {
+			home: "Une application de tâches ménagères avec points et récompenses. App mobile en React Native et backend divisé en services qui communiquent par événements, chacun avec sa base de données.",
+			pronunciation:
+				"Entraînement à l'écoute et à l'oral à partir de leçons vidéo. Répétez chaque phrase à voix haute et recevez une note de prononciation. Les enseignants créent les leçons, les élèves suivent leurs progrès.",
+			lucky:
+				"Crée des ensembles de 11 grilles de loterie avec un résultat minimum garanti par les mathématiques, puis les compare à tous les tirages passés. Une tâche quotidienne tient l'historique à jour.",
+			hub: "Un tableau de bord qui suit tous mes projets. Il lit les tâches et les commits via l'API GitHub, puis regroupe les commits dans une chronologie lisible.",
 			"xml-formatter":
 				"Un formateur XML plein écran — indenter, minifier et inspecter du XML avec coloration syntaxique en direct, glisser-déposer et URLs partageables compressées. Entièrement côté client, sans backend.",
 			"json-formatter":

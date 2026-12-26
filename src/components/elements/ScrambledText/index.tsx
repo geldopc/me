@@ -42,7 +42,7 @@ export function ScrambledText({
 		}
 
 		const split = SplitText.create(paragraphElement, {
-			type: "chars",
+			type: "words,chars",
 			charsClass: "char",
 		});
 		charsRef.current = split.chars;

@@ -4,8 +4,15 @@ import { Item } from "@/pages/Home/sections/Projects/Item";
 
 export function Projects() {
 	const { strings } = useLanguage();
-	const { title, subtitle, empty, liveCta, sourceCta, descriptions } =
-		strings.projects;
+	const {
+		title,
+		subtitle,
+		empty,
+		liveCta,
+		sourceCta,
+		inProgress,
+		descriptions,
+	} = strings.projects;
 
 	return (
 		<section
@@ -18,7 +25,7 @@ export function Projects() {
 					<p className="text-black/50 dark:text-white/50 text-lg">{subtitle}</p>
 				</div>
 				{PROJECTS.length > 0 ? (
-					<div className="space-y-6 max-w-3xl">
+					<div className="gap-6 grid md:grid-cols-2">
 						{PROJECTS.map((project) => (
 							<Item
 								key={project.id}
@@ -26,6 +33,7 @@ export function Projects() {
 								description={descriptions[project.id] ?? ""}
 								liveCta={liveCta}
 								sourceCta={sourceCta}
+								inProgress={inProgress}
 							/>
 						))}
 					</div>
